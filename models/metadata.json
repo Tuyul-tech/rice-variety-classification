@@ -1,0 +1,25 @@
+{
+  "selected_model": "Logistic Regression",
+  "accuracy": 0.916010498687664,
+  "precision_macro": 0.9161880118289354,
+  "recall_macro": 0.9119012776495751,
+  "f1_macro": 0.9138009049773756,
+  "n_samples": 3810,
+  "n_features": 7,
+  "features": [
+    "Area",
+    "Perimeter",
+    "Major_Axis_Length",
+    "Minor_Axis_Length",
+    "Eccentricity",
+    "Convex_Area",
+    "Extent"
+  ],
+  "classes": [
+    "Cammeo",
+    "Osmancik"
+  ],
+  "test_size": 0.2,
+  "random_state": 42,
+  "roc_auc": 0.9749676366297068
+}
